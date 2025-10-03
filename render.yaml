@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: coder-server
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: PASSWORD
+        value: "ادخل-باسوردك-هني"
+      - key: POSTGRES_URL
+        value: "postgres://username:password@hostname:port/dbname"
+    ports:
+      - 8080
+
